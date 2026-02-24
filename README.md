@@ -1,26 +1,22 @@
 # Home Decor
 
 **Home Decor** - интернет-магазин по продаже растений и аксессуаров к ним на базе Angular.\
-Функционал заказа товара через корзину и личного кабинета.
-Разработала сайт веб-студии с базой данных статей с использованием Angular.
-Реализовала функционал формы регистрации и логина (через токены) с валидацией, фильтрацию статей, добавление комментариев к статьям, лайков и дизлайков.
-Использовала: Angular Routing, RxJS (для асинхронных запросов), Rest API, Angular Forms,  Angular material, Responsive Layout (CSS Flexbox/Grid), слайдер (owl-carousel-o).
-Результат: Успешное завершение проекта как финальной работы курса.
+Функционал заказа товара через корзину, добавления в избранное и личного кабинета.
 
-<img width="490" alt="Каталог Home Decor" src="https://github.com/user-attachments/assets/988f2d12-d0e1-49ea-8a4d-d604e42993d6" />
-<img width="490" alt="Корзина Home Decor" src="https://github.com/user-attachments/assets/e0aaba87-31d2-4984-942d-b0ee26f3e67e" />
-<img width="490" alt="Личный кабинет Home Decor" src="https://github.com/user-attachments/assets/040cd88c-9828-42cf-a0c7-f0ab6a017f4f" />
+<img width="400" alt="Каталог Home Decor" src="https://github.com/user-attachments/assets/988f2d12-d0e1-49ea-8a4d-d604e42993d6" />
+<img width="400" alt="Корзина Home Decor" src="https://github.com/user-attachments/assets/e0aaba87-31d2-4984-942d-b0ee26f3e67e" />
+<img width="400" alt="Личный кабинет Home Decor" src="https://github.com/user-attachments/assets/040cd88c-9828-42cf-a0c7-f0ab6a017f4f" />
 
 #### Функциональные особенности
 
 - каталог товаров с категориями и отдельными страницами товара;
 - функционал регистрации и логина (через токены) с валидацией;
-- добавление/изменение/удаление заказа в корзине;
+- добавление/удаление товара в категории/странице товара/корзине;
+- добавление/удаление в избранное в категории/странице товара/корзине;
 - реализация фильтрации и сортировки на страницах каталога;
-- подсчет общей суммы заказа с учетом доставки;
-- функционал добавления в избранное из каталога и на странице товара;
 - пагинация по страницам каталога;
-- реализация личного кабинета с личной информацией и историей заказов;
+- подсчет общей суммы заказа с учетом доставки;
+- реализация личного кабинета с информацией и историей заказов;
 - деление js-кода на модули и классы;
 - работа с асинхронными HTTP-запросами.
 
@@ -44,7 +40,7 @@ Back-end:
 
 ## Getting Started
 
-This project has backend and frontend folder and .
+This project has backend and frontend folder and the MongoDB databases.
 
 ### Installing the Mongod server
 1. Download the MongoDB zip archive from the official website `https://www.mongodb.com/try/download/community`. 
